@@ -1,0 +1,708 @@
+version: "v0.4"
+project:
+  name: Subgroup Permutability in Generalized Dicyclic Groups and Parity Limits
+  description: >-
+    Formal results on inversion extensions, counting permuting subgroup pairs,
+    parity recurrences and finite integer inequalities for the separation estimates.
+  authors: [Jin Xu]
+  responsible_maintainers: [Jin Xu]
+  license: MIT
+repository:
+  role: substantive-development
+classification:
+  arxiv: [math.GR]
+  msc2020: [20D60, 20D30, 05A30]
+sources:
+  - title: Subgroup Permutability in Generalized Dicyclic Groups and Parity Limits
+    type: article
+    id: 10.5281/zenodo.25646228
+    location: https://doi.org/10.5281/zenodo.25646228
+    relationship: formalizes
+    authors: [Jin Xu]
+    note: Preprint v1. The formalization is partial.
+status:
+  scope: >-
+    Additional formalization for version v1. Binary matrix column counts, the positive-series truncation error and the four numerical enclosures are included. Infinite means are expressed through rational cuts. The comparison for all even multiplicities takes the set of 33 finite comparisons as an explicit input in Tails.all_even. The finite comparisons are separately proved in the original preprint files. Identifying the series with limits of subgroup probabilities requires further results.
+    The independent challenge contains statement placeholders.
+    See the claim index for hypotheses, auxiliary results and limitations.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      models: [GPT-6]
+      framework: OpenAI Codex
+      tool_setup: >-
+        OpenAI Codex assisted extensively in mathematical arguments, writing,
+        proof development, code, tests and statement extraction. Lean 4.37.1
+        with Std is used throughout.
+  notes: Jin Xu directed and checked the work and participated in the Lean formalization.
+fidelity:
+  divergences: >-
+    Finite sums and conditional recurrence identities have the hypotheses
+    shown in their respective statements. The analytic passage to the
+    probability limits, classification details and experimental execution
+    history are outside this snapshot's verified scope.
+review:
+  status: agent-reviewed
+  notes: Internal review. No external peer review is claimed.
+alignment:
+  namespace: Dicyclic
+  statements:
+    - source: "Bounds / Dicyclic.Bounds.odd_div"
+      lean: Dicyclic.Bounds.odd_div
+      module: Solution
+      status: proved
+    - source: "Bounds / Dicyclic.Bounds.exponent_correct"
+      lean: Dicyclic.Bounds.exponent_correct
+      module: Solution
+      status: proved
+    - source: "Bounds / Dicyclic.Bounds.weight_exact"
+      lean: Dicyclic.Bounds.weight_exact
+      module: Solution
+      status: proved
+    - source: "Bounds / Dicyclic.Bounds.kernel_exact"
+      lean: Dicyclic.Bounds.kernel_exact
+      module: Solution
+      status: proved
+    - source: "Bounds / Dicyclic.Bounds.bounds"
+      lean: Dicyclic.Bounds.bounds
+      module: Solution
+      status: proved
+    - source: "Bounds / Dicyclic.Bounds.tail_exact"
+      lean: Dicyclic.Bounds.tail_exact
+      module: Solution
+      status: proved
+    - source: "Bounds / Dicyclic.Bounds.summand_exact"
+      lean: Dicyclic.Bounds.summand_exact
+      module: Solution
+      status: proved
+    - source: "Bounds / Dicyclic.Bounds.enclosure"
+      lean: Dicyclic.Bounds.enclosure
+      module: Solution
+      status: proved
+    - source: "Bounds / Dicyclic.Bounds.separated"
+      lean: Dicyclic.Bounds.separated
+      module: Solution
+      status: proved
+    - source: "Bounds / Dicyclic.Bounds.even_zero"
+      lean: Dicyclic.Bounds.even_zero
+      module: Solution
+      status: proved
+    - source: "Bounds / Dicyclic.Bounds.odd_zero"
+      lean: Dicyclic.Bounds.odd_zero
+      module: Solution
+      status: proved
+    - source: "Bounds / Dicyclic.Bounds.even_nonzero"
+      lean: Dicyclic.Bounds.even_nonzero
+      module: Solution
+      status: proved
+    - source: "Bounds / Dicyclic.Bounds.odd_nonzero"
+      lean: Dicyclic.Bounds.odd_nonzero
+      module: Solution
+      status: proved
+    - source: "Bounds / Dicyclic.Bounds.parity_gap"
+      lean: Dicyclic.Bounds.parity_gap
+      module: Solution
+      status: proved
+    - source: "MixedScale / Dicyclic.Mixed.energy_exact"
+      lean: Dicyclic.Mixed.energy_exact
+      module: Solution
+      status: proved
+    - source: "MixedScale / Dicyclic.Mixed.wt_exact"
+      lean: Dicyclic.Mixed.wt_exact
+      module: Solution
+      status: proved
+    - source: "MixedScale / Dicyclic.Mixed.clear"
+      lean: Dicyclic.Mixed.clear
+      module: Solution
+      status: proved
+    - source: "MixedScale / Dicyclic.Mixed.dimensions"
+      lean: Dicyclic.Mixed.dimensions
+      module: Solution
+      status: proved
+    - source: "MixedScale / Dicyclic.Mixed.evaluated"
+      lean: Dicyclic.Mixed.evaluated
+      module: Solution
+      status: proved
+    - source: "MixedScale / Dicyclic.Mixed.tail_scaled"
+      lean: Dicyclic.Mixed.tail_scaled
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.q_zero"
+      lean: Dicyclic.Tails.q_zero
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.q_step"
+      lean: Dicyclic.Tails.q_step
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.q_pos"
+      lean: Dicyclic.Tails.q_pos
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.q_nn"
+      lean: Dicyclic.Tails.q_nn
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.q_mono"
+      lean: Dicyclic.Tails.q_mono
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.q_one"
+      lean: Dicyclic.Tails.q_one
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.P_unit"
+      lean: Dicyclic.Tails.P_unit
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.P_relative"
+      lean: Dicyclic.Tails.P_relative
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.P_floor"
+      lean: Dicyclic.Tails.P_floor
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.P_pos"
+      lean: Dicyclic.Tails.P_pos
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.recip_pos"
+      lean: Dicyclic.Tails.recip_pos
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.recip_nn"
+      lean: Dicyclic.Tails.recip_nn
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.recip_bound"
+      lean: Dicyclic.Tails.recip_bound
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.recip_pair"
+      lean: Dicyclic.Tails.recip_pair
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.gauss_tail"
+      lean: Dicyclic.Tails.gauss_tail
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.square_tail"
+      lean: Dicyclic.Tails.square_tail
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.gauss_total"
+      lean: Dicyclic.Tails.gauss_total
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.square_total"
+      lean: Dicyclic.Tails.square_total
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.probability_unit"
+      lean: Dicyclic.Tails.probability_unit
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.factor_unit"
+      lean: Dicyclic.Tails.factor_unit
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.first_column"
+      lean: Dicyclic.Tails.first_column
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.diagonal"
+      lean: Dicyclic.Tails.diagonal
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.factor_shift"
+      lean: Dicyclic.Tails.factor_shift
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.slack_pair"
+      lean: Dicyclic.Tails.slack_pair
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.sum_nonneg"
+      lean: Dicyclic.Tails.sum_nonneg
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.sum_mono"
+      lean: Dicyclic.Tails.sum_mono
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.sum_left"
+      lean: Dicyclic.Tails.sum_left
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.sum_right"
+      lean: Dicyclic.Tails.sum_right
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.sum_sub"
+      lean: Dicyclic.Tails.sum_sub
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.signed_mono"
+      lean: Dicyclic.Tails.signed_mono
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.unsigned_mono"
+      lean: Dicyclic.Tails.unsigned_mono
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.box_sub"
+      lean: Dicyclic.Tails.box_sub
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.box_left"
+      lean: Dicyclic.Tails.box_left
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.box_cmp"
+      lean: Dicyclic.Tails.box_cmp
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.box_mono"
+      lean: Dicyclic.Tails.box_mono
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.major_exact"
+      lean: Dicyclic.Tails.major_exact
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.prod_le"
+      lean: Dicyclic.Tails.prod_le
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.major_tail"
+      lean: Dicyclic.Tails.major_tail
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.dominated_tail"
+      lean: Dicyclic.Tails.dominated_tail
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.Params.bare_nn"
+      lean: Dicyclic.Tails.Params.bare_nn
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.Params.mass_nn"
+      lean: Dicyclic.Tails.Params.mass_nn
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.Params.kernel_unit"
+      lean: Dicyclic.Tails.Params.kernel_unit
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.Params.mass_dom"
+      lean: Dicyclic.Tails.Params.mass_dom
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.Params.partial_mono"
+      lean: Dicyclic.Tails.Params.partial_mono
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.Params.partial_tail"
+      lean: Dicyclic.Tails.Params.partial_tail
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.tail_pos"
+      lean: Dicyclic.Tails.tail_pos
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.tail_decay"
+      lean: Dicyclic.Tails.tail_decay
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.tail_small"
+      lean: Dicyclic.Tails.tail_small
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.Params.denom_pos"
+      lean: Dicyclic.Tails.Params.denom_pos
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.Params.unit"
+      lean: Dicyclic.Tails.Params.unit
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.Params.all_boxes"
+      lean: Dicyclic.Tails.Params.all_boxes
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.Params.lower_mem"
+      lean: Dicyclic.Tails.Params.lower_mem
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.Params.upper_bound"
+      lean: Dicyclic.Tails.Params.upper_bound
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.Params.mean_iff"
+      lean: Dicyclic.Tails.Params.mean_iff
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.slack_pos"
+      lean: Dicyclic.Tails.slack_pos
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.rho_ge"
+      lean: Dicyclic.Tails.rho_ge
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.loss_pos"
+      lean: Dicyclic.Tails.loss_pos
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.loss_small"
+      lean: Dicyclic.Tails.loss_small
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.finite_shift"
+      lean: Dicyclic.Tails.finite_shift
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.enclosure_shift"
+      lean: Dicyclic.Tails.enclosure_shift
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.transfer"
+      lean: Dicyclic.Tails.transfer
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.q_add"
+      lean: Dicyclic.Tails.q_add
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.q_clear"
+      lean: Dicyclic.Tails.q_clear
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.cast_minus"
+      lean: Dicyclic.Tails.cast_minus
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.P_clear"
+      lean: Dicyclic.Tails.P_clear
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.odd_clear"
+      lean: Dicyclic.Tails.odd_clear
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.hit_clear"
+      lean: Dicyclic.Tails.hit_clear
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.clear_factor"
+      lean: Dicyclic.Tails.clear_factor
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.cell_clear"
+      lean: Dicyclic.Tails.cell_clear
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.flag_clear"
+      lean: Dicyclic.Tails.flag_clear
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.R_zero"
+      lean: Dicyclic.Tails.R_zero
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.R_step"
+      lean: Dicyclic.Tails.R_step
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.R_cast"
+      lean: Dicyclic.Tails.R_cast
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.R_ext"
+      lean: Dicyclic.Tails.R_ext
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.R_add"
+      lean: Dicyclic.Tails.R_add
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.R_left"
+      lean: Dicyclic.Tails.R_left
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.R_right"
+      lean: Dicyclic.Tails.R_right
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.R_nil"
+      lean: Dicyclic.Tails.R_nil
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.R_swap"
+      lean: Dicyclic.Tails.R_swap
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.R_pad"
+      lean: Dicyclic.Tails.R_pad
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.R_delta"
+      lean: Dicyclic.Tails.R_delta
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.convolution"
+      lean: Dicyclic.Tails.convolution
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.signed_align"
+      lean: Dicyclic.Tails.signed_align
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.unsigned_align"
+      lean: Dicyclic.Tails.unsigned_align
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.box_groups"
+      lean: Dicyclic.Tails.box_groups
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.center_group"
+      lean: Dicyclic.Tails.center_group
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.cast_cell_sum"
+      lean: Dicyclic.Tails.cast_cell_sum
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.series_clear"
+      lean: Dicyclic.Tails.series_clear
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.error_clear"
+      lean: Dicyclic.Tails.error_clear
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.finite_gap"
+      lean: Dicyclic.Tails.finite_gap
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.all_even"
+      lean: Dicyclic.Tails.all_even
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.add_zero"
+      lean: Dicyclic.MatrixHit.add_zero
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.add_self"
+      lean: Dicyclic.MatrixHit.add_self
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.add_comm"
+      lean: Dicyclic.MatrixHit.add_comm
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.add_assoc"
+      lean: Dicyclic.MatrixHit.add_assoc
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.add_twice"
+      lean: Dicyclic.MatrixHit.add_twice
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.eq_iff"
+      lean: Dicyclic.MatrixHit.eq_iff
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.vectors_const"
+      lean: Dicyclic.MatrixHit.vectors_const
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.vectors_add"
+      lean: Dicyclic.MatrixHit.vectors_add
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.vectors_scale"
+      lean: Dicyclic.MatrixHit.vectors_scale
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.vectors_translation"
+      lean: Dicyclic.MatrixHit.vectors_translation
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.vectors_single"
+      lean: Dicyclic.MatrixHit.vectors_single
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.projection"
+      lean: Dicyclic.MatrixHit.projection
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.project_eq"
+      lean: Dicyclic.MatrixHit.project_eq
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.act_zero"
+      lean: Dicyclic.MatrixHit.act_zero
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.spans_zero"
+      lean: Dicyclic.MatrixHit.spans_zero
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.zero_column"
+      lean: Dicyclic.MatrixHit.zero_column
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.target_column"
+      lean: Dicyclic.MatrixHit.target_column
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.act_map"
+      lean: Dicyclic.MatrixHit.act_map
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.other_column"
+      lean: Dicyclic.MatrixHit.other_column
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.matrices_const"
+      lean: Dicyclic.MatrixHit.matrices_const
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.matrices_proj"
+      lean: Dicyclic.MatrixHit.matrices_proj
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.single_count"
+      lean: Dicyclic.MatrixHit.single_count
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.vectors_two"
+      lean: Dicyclic.MatrixHit.vectors_two
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.hits_zero"
+      lean: Dicyclic.MatrixHit.hits_zero
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.hits_count"
+      lean: Dicyclic.MatrixHit.hits_count
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.probability_exact"
+      lean: Dicyclic.MatrixHit.probability_exact
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.join_zero"
+      lean: Dicyclic.MatrixHit.join_zero
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.join_add"
+      lean: Dicyclic.MatrixHit.join_add
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.join_inj"
+      lean: Dicyclic.MatrixHit.join_inj
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.vectors_join"
+      lean: Dicyclic.MatrixHit.vectors_join
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.vectors_swap"
+      lean: Dicyclic.MatrixHit.vectors_swap
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.matrices_swap"
+      lean: Dicyclic.MatrixHit.matrices_swap
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.matrices_stack"
+      lean: Dicyclic.MatrixHit.matrices_stack
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.act_stack"
+      lean: Dicyclic.MatrixHit.act_stack
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.stack_iff"
+      lean: Dicyclic.MatrixHit.stack_iff
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.restricted_count"
+      lean: Dicyclic.MatrixHit.restricted_count
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.sample_size"
+      lean: Dicyclic.MatrixHit.sample_size
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.factor_exact"
+      lean: Dicyclic.MatrixHit.factor_exact
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.cell_exact"
+      lean: Dicyclic.MatrixHit.cell_exact
+      module: Solution
+      status: proved
+    - source: "Series7 / Dicyclic.Tails.conv7"
+      lean: Dicyclic.Tails.conv7
+      module: Solution
+      status: proved
+    - source: "Series7 / Dicyclic.Tails.signed_align7"
+      lean: Dicyclic.Tails.signed_align7
+      module: Solution
+      status: proved
+    - source: "Series7 / Dicyclic.Tails.unsigned_align7"
+      lean: Dicyclic.Tails.unsigned_align7
+      module: Solution
+      status: proved
+    - source: "Series7 / Dicyclic.Tails.swapConv7"
+      lean: Dicyclic.Tails.swapConv7
+      module: Solution
+      status: proved
+    - source: "Series7 / Dicyclic.Tails.box_groups7"
+      lean: Dicyclic.Tails.box_groups7
+      module: Solution
+      status: proved
+    - source: "Series7 / Dicyclic.Tails.cell_clear7"
+      lean: Dicyclic.Tails.cell_clear7
+      module: Solution
+      status: proved
+    - source: "Series7 / Dicyclic.Tails.flag_clear7"
+      lean: Dicyclic.Tails.flag_clear7
+      module: Solution
+      status: proved
+    - source: "Series7 / Dicyclic.Tails.center7"
+      lean: Dicyclic.Tails.center7
+      module: Solution
+      status: proved
+    - source: "Series7 / Dicyclic.Tails.box_triangle7"
+      lean: Dicyclic.Tails.box_triangle7
+      module: Solution
+      status: proved
+    - source: "Series7 / Dicyclic.Tails.scaled_mass7"
+      lean: Dicyclic.Tails.scaled_mass7
+      module: Solution
+      status: proved
+    - source: "Series7 / Dicyclic.Tails.trunc_clear7"
+      lean: Dicyclic.Tails.trunc_clear7
+      module: Solution
+      status: proved
+    - source: "Series7 / Dicyclic.Tails.scaled_tail7"
+      lean: Dicyclic.Tails.scaled_tail7
+      module: Solution
+      status: proved
+    - source: "Series7 / Dicyclic.Tails.interval7"
+      lean: Dicyclic.Tails.interval7
+      module: Solution
+      status: proved
+    - source: "Series7 / Dicyclic.Tails.all_four"
+      lean: Dicyclic.Tails.all_four
+      module: Solution
+      status: proved
